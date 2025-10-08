@@ -1,0 +1,9 @@
+PasswordStrengthCheckerSolution/
+├── PasswordStrengthCheckerSolution.sln
+├── .gitignore
+├── PasswordStrengthChecker/
+│   ├── PasswordStrengthChecker.csproj
+│   └── PasswordStrengthEvaluator.cs
+└── PasswordStrengthChecker.Tests/
+    ├── PasswordStrengthChecker.Tests.csproj
+    └── PasswordStrengthEvaluatorTests.cs

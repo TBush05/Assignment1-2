@@ -1,0 +1,9 @@
+# Ignore build outputs
+**/bin/
+**/obj/
+
+# Others (optional)
+.vscode/
+*.user
+*.suo
+*.DS_Store
